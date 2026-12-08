@@ -1,0 +1,7 @@
+Dyadelta
+
+Derived from the original QuasicrystalMemoryBackend research implementation.
+Copyright (c) 2026 QuasicrystalMemoryBackend contributors.
+
+The initial independent distribution retains the original research attribution.
+Third-party dependencies are separately licensed.
